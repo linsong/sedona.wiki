@@ -1,6 +1,6 @@
 Welcome to the Sedona wiki!
 
-## Ideas ##
+## Ideas ## 
 ### Kits ###
 * MQTT(under work)
 * Haystack
